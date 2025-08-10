@@ -1,0 +1,9 @@
+body{
+    font-family: 'Segoe UI', sans-serif;;
+}
+
+#moviePoster {
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
